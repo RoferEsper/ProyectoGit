@@ -1,0 +1,20 @@
+Primero inicializamos en la terminal y posicionados en la carpeta raiz, 
+ejecutamos  git init
+
+Creamos 2 carpetas. Front y Back
+
+en Front,   npm create vite@latest
+            npm i
+
+en back,  npm init -y
+            npm i express 
+            npm i nodemon
+            npm i mysql2
+
+Creamos el archivo en backend. llamado index.js
+ carpetas,  router ()
+            controllers  (Logica de negocio en donde vamos a realizar las peticiones que necesitamos)
+            config DB  con su archivo dataBase.js
+
+
+en nuestra bases de datos, vamos a crear una DB. 
